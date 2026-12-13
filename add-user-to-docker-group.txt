@@ -1,0 +1,13 @@
+# 1. Ensure the group exists (most installs create it automatically)
+getent group docker || sudo groupadd docker
+
+# 2. Add your user to it
+sudo usermod -aG docker $USER
+
+# 3. Apply the new group — pick one:
+newgrp docker          # current shell only
+# or log out and back in (full session refresh)
+# or on WSL: wsl --shutdown from PowerShell, then reopen
+
+id          # "docker" should appear in the group list
+docker ps   # should work without sudo   
