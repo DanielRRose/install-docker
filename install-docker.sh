@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # install-docker.sh
-# Usage: curl -fsSL https://raw.githubusercontent.com/YOUR_USER/install-docker/main/install-docker.sh | sudo bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/DanielRRose/install-docker/main/install-docker.sh | sudo bash
 
 # --- Preflight ---
 if [[ $EUID -ne 0 ]]; then
